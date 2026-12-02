@@ -24,8 +24,8 @@ Names describe function and may not match the enclosure legend.
 
 | Path | Contents |
 |------|----------|
-| `Vortex Drive.eprj2` | EasyEDA Pro project (schematic and PCB) |
-| `Legend.dxf` | Enclosure legend artwork |
+| `hardware/` | EasyEDA Pro project (`Vortex Drive.eprj2`: schematic and PCB) |
+| `mechanical/` | `Legend.dxf`, the enclosure legend artwork |
 | `docs/circuits/` | Source files for the documentation schematics |
 | `docs/design/` | [Design notes](docs/design/README.md) |
 | `docs/reference/` | [Third-party reference documents](docs/reference/README.md) (not included) |

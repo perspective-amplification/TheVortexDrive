@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Extract schematic sheets from an EasyEDA Pro project (.eprj2).
 
-Usage: python3 eda2spice.py "../Vortex Drive.eprj2" > netlist.txt
+Usage: python3 eda2spice.py "../hardware/Vortex Drive.eprj2" > netlist.txt
 
 The project is opened read-only. Connectivity comes from the schematic sheets,
 not the PCB. Only the features used by this project are supported.

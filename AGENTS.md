@@ -2,10 +2,12 @@
 
 The Vortex Drive is one pedal in a range of open-hardware guitar pedals from Perspective Amplification. This repository holds the design and content for this pedal only; overall web content belongs to a separate project.
 
+Conventions shared by all the pedal repositories are in the [hardware repository standard](https://github.com/perspective-amplification/standards/blob/main/hardware-repo-standard.md). The rules below are the essential ones and apply even if that document cannot be read.
+
 ## Layout
 
-- `Vortex Drive.eprj2` - EasyEDA Pro project. Schematic sheets: Input Output, Filter, Distortion, Switching.
-- `Legend.dxf` - enclosure legend
+- `hardware/Vortex Drive.eprj2` - EasyEDA Pro project. Schematic sheets: Input Output, Filter, Distortion, Switching.
+- `mechanical/Legend.dxf` - enclosure legend
 - `docs/circuits/` - documentation schematic sources
 - `docs/design/` - design notes in Markdown
 - `docs/reference/` - index of third-party documents

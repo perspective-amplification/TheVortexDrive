@@ -16,7 +16,7 @@ Needs Python 3, NumPy, Matplotlib and `ngspice` on the path.
 
     python3 run_sim.py
 
-`python3 eda2spice.py "../Vortex Drive.eprj2"` lists the extracted netlist.
+`python3 eda2spice.py "../hardware/Vortex Drive.eprj2"` lists the extracted netlist.
 
 ## Assumptions and limits
 

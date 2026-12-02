@@ -18,7 +18,7 @@ import numpy as np
 import eda2spice
 
 HERE = Path(__file__).resolve().parent
-PROJECT = HERE.parent / "Vortex Drive.eprj2"
+PROJECT = HERE.parent / "hardware" / "Vortex Drive.eprj2"
 OUT = HERE / "results"
 VREF = {"VREF": "0"}   # Vref is signal ground
 OPAMP = ".subckt opamp p n o\nE1 o 0 p n 1e6\n.ends"
