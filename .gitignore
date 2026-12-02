@@ -1,0 +1,29 @@
+# Operating system
+Thumbs.db
+Desktop.ini
+.DS_Store
+$RECYCLE.BIN/
+
+# Editors and tools
+.vscode/
+.idea/
+*.swp
+*~
+*.tmp
+
+# CAD working and backup files
+*.eprj2-journal
+*.eprj2-wal
+*.eprj2-shm
+*.bak
+*.dwl
+*.dwl2
+_autosave*
+
+# Secrets and local settings
+.env
+.claude/settings.local.json
+
+# Third-party reference documents (kept locally, not redistributed)
+fractal_legacy_documentation.pdf
+docs/reference/*.pdf

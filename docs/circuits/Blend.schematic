@@ -1,0 +1,1080 @@
+{
+    "components": [
+        {
+            "id": 10,
+            "kind": "Block.DifferentialAmplifier",
+            "mirrored": true,
+            "properties": [
+                {
+                    "id": "reference",
+                    "value": "B2",
+                    "visible": false
+                },
+                {
+                    "id": "value",
+                    "value": "",
+                    "visible": true
+                }
+            ],
+            "propertyBlockJustification": "left",
+            "rotation": 180,
+            "x": 150,
+            "y": -200
+        },
+        {
+            "id": 11,
+            "kind": "Block.InverseFunction",
+            "mirrored": false,
+            "properties": [
+                {
+                    "id": "reference",
+                    "value": "B3",
+                    "visible": false
+                },
+                {
+                    "id": "value",
+                    "value": "f⁻¹(v)",
+                    "visible": true
+                }
+            ],
+            "propertyBlockJustification": "left",
+            "rotation": 0,
+            "x": 50,
+            "y": -150
+        },
+        {
+            "id": 13,
+            "kind": "Potentiometer",
+            "mirrored": true,
+            "properties": [
+                {
+                    "id": "reference",
+                    "value": "VR1",
+                    "visible": true
+                },
+                {
+                    "id": "value",
+                    "value": "",
+                    "visible": true
+                }
+            ],
+            "propertyBlockJustification": "left",
+            "propertyBlockOffset": {
+                "x": -30,
+                "y": -6
+            },
+            "rotation": 90,
+            "x": -50,
+            "y": -200
+        },
+        {
+            "id": 14,
+            "kind": "Port.Input",
+            "mirrored": false,
+            "properties": [
+                {
+                    "id": "reference",
+                    "value": "PORT3",
+                    "visible": false
+                },
+                {
+                    "id": "value",
+                    "value": "IN",
+                    "visible": true
+                }
+            ],
+            "propertyBlockJustification": "left",
+            "propertyBlockOffset": {
+                "x": -26,
+                "y": -6
+            },
+            "rotation": 0,
+            "x": -140,
+            "y": -300
+        },
+        {
+            "id": 15,
+            "kind": "Block.InvertingSummingNode",
+            "mirrored": false,
+            "properties": [
+                {
+                    "id": "reference",
+                    "value": "B1",
+                    "visible": false
+                },
+                {
+                    "id": "value",
+                    "value": "",
+                    "visible": true
+                }
+            ],
+            "propertyBlockJustification": "left",
+            "rotation": 0,
+            "x": 250,
+            "y": -210
+        },
+        {
+            "id": 16,
+            "kind": "Port.Output",
+            "mirrored": false,
+            "properties": [
+                {
+                    "id": "reference",
+                    "value": "PORT1",
+                    "visible": false
+                },
+                {
+                    "id": "value",
+                    "value": "OUT",
+                    "visible": true
+                }
+            ],
+            "propertyBlockJustification": "left",
+            "propertyBlockOffset": {
+                "x": 16,
+                "y": -8
+            },
+            "rotation": 0,
+            "x": 390,
+            "y": -210
+        }
+    ],
+    "drawingLooseness": 1,
+    "drawingStrokes": 1,
+    "drawingStyle": "hand-drawn",
+    "drawingVariation": "individual",
+    "formatVersion": 14,
+    "grid": {
+        "spacing": 10
+    },
+    "nodes": [
+        {
+            "id": 2,
+            "x": 0,
+            "y": -200
+        },
+        {
+            "id": 3,
+            "x": -100,
+            "y": -300
+        },
+        {
+            "id": 4,
+            "x": 300,
+            "y": -210
+        },
+        {
+            "id": 6,
+            "x": -50,
+            "y": -300
+        }
+    ],
+    "notes": [
+        {
+            "fillColor": "none",
+            "id": 1,
+            "justification": "left",
+            "outlineColor": "none",
+            "text": "Vx",
+            "width": 20,
+            "x": 190,
+            "y": -190
+        }
+    ],
+    "symbols": [
+        {
+            "category": "Block Schematics",
+            "id": "Block.DifferentialAmplifier",
+            "name": "Differential Amplifier",
+            "primitives": [
+                {
+                    "filled": true,
+                    "kind": "Polygon",
+                    "points": [
+                        [
+                            -20,
+                            -20
+                        ],
+                        [
+                            20,
+                            -20
+                        ],
+                        [
+                            20,
+                            20
+                        ],
+                        [
+                            -20,
+                            20
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            -30,
+                            -10
+                        ],
+                        [
+                            -20,
+                            -10
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            -30,
+                            10
+                        ],
+                        [
+                            -20,
+                            10
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            20,
+                            0
+                        ],
+                        [
+                            30,
+                            0
+                        ]
+                    ]
+                },
+                {
+                    "filled": false,
+                    "kind": "Polygon",
+                    "points": [
+                        [
+                            -9,
+                            -14
+                        ],
+                        [
+                            14,
+                            0
+                        ],
+                        [
+                            -9,
+                            14
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            -17,
+                            -10
+                        ],
+                        [
+                            -12,
+                            -10
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            -14.5,
+                            -12.5
+                        ],
+                        [
+                            -14.5,
+                            -7.5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            -17,
+                            10
+                        ],
+                        [
+                            -12,
+                            10
+                        ]
+                    ]
+                }
+            ],
+            "referencePrefix": "B",
+            "showsReference": true,
+            "terminals": [
+                {
+                    "name": "in+",
+                    "x": -30,
+                    "y": -10
+                },
+                {
+                    "name": "in-",
+                    "x": -30,
+                    "y": 10
+                },
+                {
+                    "name": "out",
+                    "x": 30,
+                    "y": 0
+                }
+            ]
+        },
+        {
+            "category": "Block Schematics",
+            "centeredValue": true,
+            "defaultValue": "f⁻¹(v)",
+            "id": "Block.InverseFunction",
+            "name": "Inverse Function Block",
+            "primitives": [
+                {
+                    "filled": true,
+                    "kind": "Polygon",
+                    "points": [
+                        [
+                            -20,
+                            -20
+                        ],
+                        [
+                            20,
+                            -20
+                        ],
+                        [
+                            20,
+                            20
+                        ],
+                        [
+                            -20,
+                            20
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            -30,
+                            0
+                        ],
+                        [
+                            -20,
+                            0
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            20,
+                            0
+                        ],
+                        [
+                            30,
+                            0
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Polyline",
+                    "points": [
+                        [
+                            24,
+                            -3
+                        ],
+                        [
+                            29,
+                            0
+                        ],
+                        [
+                            24,
+                            3
+                        ]
+                    ]
+                }
+            ],
+            "referencePrefix": "B",
+            "showsReference": false,
+            "terminals": [
+                {
+                    "name": "in",
+                    "x": -30,
+                    "y": 0
+                },
+                {
+                    "name": "out",
+                    "x": 30,
+                    "y": 0
+                }
+            ]
+        },
+        {
+            "category": "Block Schematics",
+            "id": "Block.InvertingSummingNode",
+            "name": "Inverting Summing Node",
+            "primitives": [
+                {
+                    "filled": true,
+                    "kind": "Polygon",
+                    "points": [
+                        [
+                            -20,
+                            -20
+                        ],
+                        [
+                            20,
+                            -20
+                        ],
+                        [
+                            20,
+                            20
+                        ],
+                        [
+                            -20,
+                            20
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            -30,
+                            -10
+                        ],
+                        [
+                            -20,
+                            -10
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            -30,
+                            10
+                        ],
+                        [
+                            -20,
+                            10
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            20,
+                            0
+                        ],
+                        [
+                            30,
+                            0
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            -15,
+                            0
+                        ],
+                        [
+                            -7,
+                            0
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Polyline",
+                    "points": [
+                        [
+                            15,
+                            -12
+                        ],
+                        [
+                            -4,
+                            -12
+                        ],
+                        [
+                            5,
+                            0
+                        ],
+                        [
+                            -4,
+                            12
+                        ],
+                        [
+                            15,
+                            12
+                        ]
+                    ]
+                }
+            ],
+            "referencePrefix": "B",
+            "showsReference": true,
+            "terminals": [
+                {
+                    "name": "in1",
+                    "x": -30,
+                    "y": -10
+                },
+                {
+                    "name": "in2",
+                    "x": -30,
+                    "y": 10
+                },
+                {
+                    "name": "out",
+                    "x": 30,
+                    "y": 0
+                }
+            ]
+        },
+        {
+            "category": "Signals/Ports",
+            "defaultValue": "IN",
+            "id": "Port.Input",
+            "name": "Input",
+            "primitives": [
+                {
+                    "filled": true,
+                    "kind": "Polygon",
+                    "points": [
+                        [
+                            -10,
+                            -6
+                        ],
+                        [
+                            4,
+                            -6
+                        ],
+                        [
+                            10,
+                            0
+                        ],
+                        [
+                            4,
+                            6
+                        ],
+                        [
+                            -10,
+                            6
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            10,
+                            0
+                        ],
+                        [
+                            20,
+                            0
+                        ]
+                    ]
+                }
+            ],
+            "referencePrefix": "PORT",
+            "showsReference": false,
+            "terminals": [
+                {
+                    "name": "connection",
+                    "x": 20,
+                    "y": 0
+                }
+            ]
+        },
+        {
+            "category": "Signals/Ports",
+            "defaultValue": "OUT",
+            "id": "Port.Output",
+            "name": "Output",
+            "primitives": [
+                {
+                    "filled": true,
+                    "kind": "Polygon",
+                    "points": [
+                        [
+                            -10,
+                            -6
+                        ],
+                        [
+                            4,
+                            -6
+                        ],
+                        [
+                            10,
+                            0
+                        ],
+                        [
+                            4,
+                            6
+                        ],
+                        [
+                            -10,
+                            6
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            -20,
+                            0
+                        ],
+                        [
+                            -10,
+                            0
+                        ]
+                    ]
+                }
+            ],
+            "referencePrefix": "PORT",
+            "showsReference": false,
+            "terminals": [
+                {
+                    "name": "connection",
+                    "x": -20,
+                    "y": 0
+                }
+            ]
+        },
+        {
+            "category": "Passives",
+            "id": "Potentiometer",
+            "name": "Potentiometer",
+            "primitives": [
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            -20,
+                            0
+                        ],
+                        [
+                            -10,
+                            0
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            10,
+                            0
+                        ],
+                        [
+                            20,
+                            0
+                        ]
+                    ]
+                },
+                {
+                    "filled": true,
+                    "kind": "Polygon",
+                    "points": [
+                        [
+                            -10,
+                            -5
+                        ],
+                        [
+                            10,
+                            -5
+                        ],
+                        [
+                            10,
+                            5
+                        ],
+                        [
+                            -10,
+                            5
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            0,
+                            -20
+                        ],
+                        [
+                            0,
+                            -5
+                        ]
+                    ]
+                },
+                {
+                    "fillColor": "black",
+                    "filled": true,
+                    "kind": "Polygon",
+                    "points": [
+                        [
+                            -4,
+                            -13
+                        ],
+                        [
+                            0,
+                            -5
+                        ],
+                        [
+                            4,
+                            -13
+                        ]
+                    ]
+                },
+                {
+                    "kind": "Line",
+                    "points": [
+                        [
+                            -6,
+                            0
+                        ],
+                        [
+                            5,
+                            0
+                        ]
+                    ]
+                },
+                {
+                    "fillColor": "black",
+                    "filled": true,
+                    "kind": "Polygon",
+                    "points": [
+                        [
+                            2,
+                            -2
+                        ],
+                        [
+                            6,
+                            0
+                        ],
+                        [
+                            2,
+                            2
+                        ]
+                    ]
+                }
+            ],
+            "referencePrefix": "VR",
+            "showsReference": true,
+            "terminals": [
+                {
+                    "name": "1",
+                    "x": -20,
+                    "y": 0
+                },
+                {
+                    "name": "2",
+                    "x": 20,
+                    "y": 0
+                },
+                {
+                    "name": "wiper",
+                    "x": 0,
+                    "y": -20
+                }
+            ]
+        }
+    ],
+    "wires": [
+        {
+            "end": {
+                "component": 11,
+                "terminal": 0
+            },
+            "id": 10,
+            "points": [
+                [
+                    0,
+                    -200
+                ],
+                [
+                    0,
+                    -150
+                ],
+                [
+                    20,
+                    -150
+                ]
+            ],
+            "start": {
+                "node": 2
+            }
+        },
+        {
+            "end": {
+                "node": 3
+            },
+            "id": 14,
+            "points": [
+                [
+                    -120,
+                    -300
+                ],
+                [
+                    -100,
+                    -300
+                ]
+            ],
+            "start": {
+                "component": 14,
+                "terminal": 0
+            }
+        },
+        {
+            "end": {
+                "component": 15,
+                "terminal": 1
+            },
+            "id": 13,
+            "points": [
+                [
+                    180,
+                    -200
+                ],
+                [
+                    220,
+                    -200
+                ]
+            ],
+            "start": {
+                "component": 10,
+                "terminal": 2
+            }
+        },
+        {
+            "end": {
+                "node": 6
+            },
+            "id": 23,
+            "points": [
+                [
+                    -100,
+                    -300
+                ],
+                [
+                    -50,
+                    -300
+                ]
+            ],
+            "start": {
+                "node": 3
+            }
+        },
+        {
+            "end": {
+                "component": 15,
+                "terminal": 0
+            },
+            "id": 24,
+            "points": [
+                [
+                    -50,
+                    -300
+                ],
+                [
+                    200,
+                    -300
+                ],
+                [
+                    200,
+                    -240
+                ],
+                [
+                    200,
+                    -220
+                ],
+                [
+                    220,
+                    -220
+                ]
+            ],
+            "start": {
+                "node": 6
+            }
+        },
+        {
+            "end": {
+                "component": 15,
+                "terminal": 2
+            },
+            "id": 19,
+            "points": [
+                [
+                    300,
+                    -210
+                ],
+                [
+                    280,
+                    -210
+                ]
+            ],
+            "start": {
+                "node": 4
+            }
+        },
+        {
+            "end": {
+                "node": 4
+            },
+            "id": 20,
+            "points": [
+                [
+                    370,
+                    -210
+                ],
+                [
+                    300,
+                    -210
+                ]
+            ],
+            "start": {
+                "component": 16,
+                "terminal": 0
+            }
+        },
+        {
+            "end": {
+                "node": 2
+            },
+            "id": 21,
+            "points": [
+                [
+                    120,
+                    -210
+                ],
+                [
+                    100,
+                    -210
+                ],
+                [
+                    100,
+                    -250
+                ],
+                [
+                    0,
+                    -250
+                ],
+                [
+                    0,
+                    -200
+                ]
+            ],
+            "start": {
+                "component": 10,
+                "terminal": 1
+            }
+        },
+        {
+            "end": {
+                "component": 10,
+                "terminal": 0
+            },
+            "id": 22,
+            "points": [
+                [
+                    80,
+                    -150
+                ],
+                [
+                    100,
+                    -150
+                ],
+                [
+                    100,
+                    -190
+                ],
+                [
+                    120,
+                    -190
+                ]
+            ],
+            "start": {
+                "component": 11,
+                "terminal": 1
+            }
+        },
+        {
+            "end": {
+                "node": 2
+            },
+            "id": 26,
+            "points": [
+                [
+                    -30,
+                    -200
+                ],
+                [
+                    0,
+                    -200
+                ]
+            ],
+            "start": {
+                "component": 13,
+                "terminal": 2
+            }
+        },
+        {
+            "end": {
+                "node": 6
+            },
+            "id": 27,
+            "points": [
+                [
+                    -50,
+                    -220
+                ],
+                [
+                    -50,
+                    -300
+                ]
+            ],
+            "start": {
+                "component": 13,
+                "terminal": 1
+            }
+        },
+        {
+            "end": {
+                "node": 4
+            },
+            "id": 28,
+            "points": [
+                [
+                    -50,
+                    -180
+                ],
+                [
+                    -50,
+                    -100
+                ],
+                [
+                    300,
+                    -100
+                ],
+                [
+                    300,
+                    -210
+                ]
+            ],
+            "start": {
+                "component": 13,
+                "terminal": 0
+            }
+        }
+    ]
+}
