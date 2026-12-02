@@ -19,6 +19,8 @@ $RECYCLE.BIN/
 *.dwl
 *.dwl2
 _autosave*
+*_backup/
+*.eprj_backup
 
 # Secrets and local settings
 .env
